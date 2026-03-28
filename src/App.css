@@ -1,0 +1,19 @@
+main {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;    
+  gap: 50px;              
+  padding: 50px 0;        
+  min-height: 100vh;
+  /* Altere a linha abaixo para fixar o preto */
+  background-color: #16171d; 
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
